@@ -75,6 +75,8 @@ Respuesta:
 
 ## Despliegue en Render
 
+[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/DavidGitme/taller_regrecion)
+
 - **Build command:** `pip install -r requirements.txt`
 - **Start command:** `uvicorn main:app --host 0.0.0.0 --port $PORT`
 - Variable de entorno `PYTHON_VERSION = 3.13.18` (la misma versión con la que se entrenó el .pkl).
